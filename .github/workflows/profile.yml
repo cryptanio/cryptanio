@@ -1,0 +1,24 @@
+name: Profile and localized guide links
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read the published API clients and guides
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: cryptanio/api-clients
+          ref: main
+          path: api-clients
+          persist-credentials: false
+      - name: Check all profile languages against api-clients
+        run: python3 tests/links.py api-clients
