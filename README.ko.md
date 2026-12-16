@@ -39,6 +39,16 @@
 
 [빠른 시작](https://github.com/cryptanio/api-clients/blob/main/docs/ko/quick-start.md) · [예제](https://github.com/cryptanio/api-clients/blob/main/examples/README.ko.md) · [웹훅](https://github.com/cryptanio/api-clients/blob/main/docs/ko/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### 연동 가이드
+
+각 가이드에는 인증 정보 없이 실행할 수 있는 예제와 로컬에서 반복할 수 있는 테스트가 있습니다.
+
+- [Python과 Flask로 ETH 결제 받기](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.ko.md)
+- [Telegram 봇으로 청구서 결제 테스트하기](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.ko.md)
+- [서명된 웹훅으로 주문을 한 번만 결제 처리하기](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.ko.md)
+
+**[가이드 10개 모두 보기](https://github.com/cryptanio/api-clients/blob/main/guides/README.ko.md)**
+
 ---
 
 [웹사이트](https://cryptanio.com/ko/) · [위키](https://cryptanio.com/ko/wiki/) · [자주 묻는 질문](https://cryptanio.com/ko/faq/) · [소식](https://cryptanio.com/ko/news/) · [변경 기록(영어)](https://cryptanio.com/changelog/) · [문의](https://cryptanio.com/ko/contact/)

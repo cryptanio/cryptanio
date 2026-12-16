@@ -39,6 +39,16 @@ En [Cryptanio API Clients](https://github.com/cryptanio/api-clients/blob/main/RE
 
 [Inicio rápido](https://github.com/cryptanio/api-clients/blob/main/docs/es/quick-start.md) · [Ejemplos](https://github.com/cryptanio/api-clients/blob/main/examples/README.es.md) · [Webhooks](https://github.com/cryptanio/api-clients/blob/main/docs/es/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### Guías de integración
+
+Cada guía incluye un ejemplo que funciona sin credenciales y pruebas que puedes repetir en tu equipo.
+
+- [Cómo aceptar pagos en ETH con Python y Flask](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.es.md)
+- [Cómo probar un pago con factura desde un bot de Telegram](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.es.md)
+- [Cómo confirmar un pedido una sola vez con un webhook firmado](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.es.md)
+
+**[Ver las 10 guías](https://github.com/cryptanio/api-clients/blob/main/guides/README.es.md)**
+
 ---
 
 [Sitio web](https://cryptanio.com/es/) · [Wiki](https://cryptanio.com/es/wiki/) · [Preguntas frecuentes](https://cryptanio.com/es/faq/) · [Noticias](https://cryptanio.com/es/news/) · [Registro de cambios (EN)](https://cryptanio.com/changelog/) · [Contacto](https://cryptanio.com/es/contact/)

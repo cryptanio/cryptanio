@@ -39,6 +39,16 @@
 
 [クイックスタート](https://github.com/cryptanio/api-clients/blob/main/docs/ja/quick-start.md) · [サンプル](https://github.com/cryptanio/api-clients/blob/main/examples/README.ja.md) · [Webhook](https://github.com/cryptanio/api-clients/blob/main/docs/ja/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### 連携ガイド
+
+各ガイドには認証情報なしで動くサンプルと、ローカルで繰り返し実行できるテストがあります。
+
+- [Python と Flask で ETH 決済を受け付ける](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.ja.md)
+- [Telegram ボットで請求書の決済をテストする](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.ja.md)
+- [署名付き Webhook で注文の入金を一度だけ記録する](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.ja.md)
+
+**[全 10 件のガイドを見る](https://github.com/cryptanio/api-clients/blob/main/guides/README.ja.md)**
+
 ---
 
 [公式サイト](https://cryptanio.com/ja/) · [Wiki](https://cryptanio.com/ja/wiki/) · [よくある質問](https://cryptanio.com/ja/faq/) · [ニュース](https://cryptanio.com/ja/news/) · [変更履歴（英語）](https://cryptanio.com/changelog/) · [お問い合わせ](https://cryptanio.com/ja/contact/)

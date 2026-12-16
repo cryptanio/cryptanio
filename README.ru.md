@@ -39,6 +39,16 @@
 
 [Быстрый старт](https://github.com/cryptanio/api-clients/blob/main/docs/ru/quick-start.md) · [Примеры](https://github.com/cryptanio/api-clients/blob/main/examples/README.ru.md) · [Вебхуки](https://github.com/cryptanio/api-clients/blob/main/docs/ru/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### Руководства по интеграции
+
+В каждом руководстве есть пример, который запускается без ключей, и тесты для локальной проверки.
+
+- [Как принимать оплату в ETH на Python и Flask](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.ru.md)
+- [Как проверить оплату инвойса в Telegram-боте](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.ru.md)
+- [Как подтвердить заказ один раз при повторной доставке вебхука](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.ru.md)
+
+**[Все 10 руководств](https://github.com/cryptanio/api-clients/blob/main/guides/README.ru.md)**
+
 ---
 
 [Сайт](https://cryptanio.com/ru/) · [Wiki](https://cryptanio.com/ru/wiki/) · [Вопросы и ответы](https://cryptanio.com/ru/faq/) · [Новости](https://cryptanio.com/ru/news/) · [История изменений (EN)](https://cryptanio.com/changelog/) · [Контакты](https://cryptanio.com/ru/contact/)

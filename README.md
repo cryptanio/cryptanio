@@ -39,6 +39,16 @@ The [REST API](https://cryptanio.com/docs.html) lets your server create invoices
 
 [Quick start](https://github.com/cryptanio/api-clients/blob/main/docs/quick-start.md) · [Examples](https://github.com/cryptanio/api-clients/blob/main/examples/README.md) · [Webhooks](https://github.com/cryptanio/api-clients/blob/main/docs/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### Integration guides
+
+Each guide includes an example you can run without credentials and tests you can repeat locally.
+
+- [Accept an ETH payment with Python and Flask](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.md)
+- [Test a Telegram payment bot with a Cryptanio invoice](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.md)
+- [Confirm an order once with a signed webhook](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.md)
+
+**[All 10 guides](https://github.com/cryptanio/api-clients/blob/main/guides/README.md)**
+
 ---
 
 [Website](https://cryptanio.com/) · [Wiki](https://cryptanio.com/wiki/) · [FAQ](https://cryptanio.com/faq/) · [News](https://cryptanio.com/news/) · [Changelog](https://cryptanio.com/changelog/) · [Contact](https://cryptanio.com/contact/)

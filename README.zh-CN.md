@@ -39,6 +39,16 @@
 
 [快速入门](https://github.com/cryptanio/api-clients/blob/main/docs/zh-CN/quick-start.md) · [示例](https://github.com/cryptanio/api-clients/blob/main/examples/README.zh-CN.md) · [Webhook](https://github.com/cryptanio/api-clients/blob/main/docs/zh-CN/webhooks.md) · [OpenAPI](https://github.com/cryptanio/api-clients/blob/main/openapi/openapi.json)
 
+### 集成指南
+
+每篇指南都提供无需密钥即可运行的示例和可在本地重复执行的测试。
+
+- [使用 Python 和 Flask 接受 ETH 付款](https://github.com/cryptanio/api-clients/blob/main/guides/python-crypto-payments/README.zh-CN.md)
+- [用 Telegram 机器人测试账单支付](https://github.com/cryptanio/api-clients/blob/main/guides/telegram-payment-bot/README.zh-CN.md)
+- [通过签名 Webhook 确保同一订单只入账一次](https://github.com/cryptanio/api-clients/blob/main/guides/webhook-order-confirmation/README.zh-CN.md)
+
+**[查看全部 10 篇指南](https://github.com/cryptanio/api-clients/blob/main/guides/README.zh-CN.md)**
+
 ---
 
 [官网](https://cryptanio.com/zh/) · [维基](https://cryptanio.com/zh/wiki/) · [常见问题](https://cryptanio.com/zh/faq/) · [新闻](https://cryptanio.com/zh/news/) · [更新日志（英文）](https://cryptanio.com/changelog/) · [联系我们](https://cryptanio.com/zh/contact/)
